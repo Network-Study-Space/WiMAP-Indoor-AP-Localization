@@ -1,1 +1,0 @@
-# WiMAP-Indoor-AP-Localization
