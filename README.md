@@ -50,6 +50,10 @@ This repository bridges academic research with practical network security automa
    ```
 
 ---
+## 🔗 Related Academic & Networking Work
+This repository is part of my broader practical portfolio in Network and Security Engineering. You can explore my other hands-on labs and study notes in my main learning repository:
+* **[Network Learning Journey](https://github.com):** Contains 45+ Cisco Packet Tracer enterprise networking labs, Information Security labs, and Wireshark packet analysis notes.
+
 
 ## 🙏 Acknowledgment & Academic Reference
 This project was developed as part of the Wireless Networks course under the supervision and guidance of **Prof. Fahed Awad** (Jordan University of Science and Technology - JUST), building upon his original research paper:
